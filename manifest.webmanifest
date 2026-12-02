@@ -1,0 +1,12 @@
+{
+  "name": "Vida Vital, Centro de Exercício, Saúde Física e Bem-Estar",
+  "short_name": "Vida Vital",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0f4c5c",
+  "icons": [
+    {"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

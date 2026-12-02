@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vida Vital, Centro de Exercício, Saúde Física e Bem-Estar</title>
+<meta name="description" content="Vida Vital, centro de exercício, saúde física e bem-estar em Malhangalene, Maputo. Reabilitação física, acompanhamento de gestantes, treino personalizado, ginástica laboral e quick massage para empresas.">
+<meta property="og:title" content="Vida Vital, Centro de Exercício, Saúde Física e Bem-Estar">
+<meta property="og:description" content="Vida Vital, centro de exercício, saúde física e bem-estar em Malhangalene, Maputo. Reabilitação física, acompanhamento de gestantes, treino personalizado, ginástica laboral e quick massage para empresas.">
+<meta property="og:image" content="assets/icon-512.png">
+<link rel="alternate" hreflang="pt" href="index.html">
+<link rel="alternate" hreflang="en" href="en/index.html">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f4c5c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Vida Vital">
+<meta name="format-detection" content="telephone=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: próximo, claro e calmo; um centro de saúde de bairro que explica sem prometer de mais.
+   IDEA: o círculo do emblema (coluna, figura em movimento, folha) como forma que se repete.
+   COLOUR and TYPE: azul #1359cf e verde #2e8b12 do logótipo, amarelo #f5b800 em pormenores,
+   azul-petróleo #0f4c5c do cartão de visita nas faixas escuras; Montserrat nos títulos, Source Sans 3 no texto.
+   LAYOUT: abertura, serviços, para quem, empresas, como funciona, galeria, equipa e horário, perguntas, opiniões, contacto. */
+:root{color-scheme:light;
+--bg:#ffffff;--ink:#16252b;--muted:#4f6168;--blue:#1359cf;--blue-d:#0d3f94;--green:#2e8b12;--green-d:#236b0d;
+--yel:#f5b800;--teal:#0f4c5c;--teal-d:#0b3a46;--panel:#f1f6f2;--line:#dce6e1;--wa:#1fa855}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;font-weight:800;line-height:1.12;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(34px,5vw,56px)}h2{font-size:clamp(27px,3.4vw,38px)}h3{font-size:20px;font-weight:700}
+p{margin:0 0 1em}a{color:inherit}img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding:clamp(44px,6vw,84px) max(5vw,16px)}
+.intro{max-width:44em;color:var(--muted);margin-top:12px}
+.kick{display:inline-block;font:700 14px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+
+/* navegação */
+header{position:sticky;top:0;z-index:5;background:#fffffff2;backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:8px 26px;flex-wrap:wrap;padding:8px max(5vw,16px);max-width:1200px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:50px;height:50px;object-fit:contain}
+.brand b{display:block;font:800 22px/1 Montserrat,sans-serif;letter-spacing:.01em}
+.brand b span:first-child{color:var(--green)}.brand b span:last-child{color:var(--blue)}
+.brand small{display:block;font-size:12.5px;color:var(--muted);margin-top:3px;line-height:1.2}
+.nav nav{display:flex;gap:2px 20px;flex-wrap:wrap;margin-inline-start:auto}
+.nav nav a{text-decoration:none;font-size:16px;font-weight:600;padding:10px 2px;color:var(--ink)}
+.nav nav a:hover{color:var(--blue)}
+.nav nav a.lang{color:var(--blue);font-weight:700}
+
+/* abertura */
+.hero{background:linear-gradient(180deg,#f4f9f5,#ffffff);overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+.hero h1{margin-top:10px;color:var(--teal-d)}
+.hero h1 em{font-style:normal;color:var(--green)}
+.hero p.lead{font-size:20px;color:var(--muted);max-width:32em;margin-top:18px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;font:700 17px "Source Sans 3",sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn svg{width:22px;height:22px;flex:none}
+.btn.wa{background:var(--wa);color:#fff}.btn.wa:hover{background:#178c46}
+.btn.sec{border:2px solid var(--blue);color:var(--blue);background:none}.btn.sec:hover{background:#1359cf12}
+.facts{list-style:none;padding:0;margin:28px 0 0;display:flex;flex-wrap:wrap;gap:10px 22px;font-size:16px;font-weight:600}
+.facts li{display:flex;align-items:center;gap:8px}
+.facts li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--yel);flex:none}
+.pics{position:relative;display:grid;grid-template-columns:1.1fr 1fr;gap:14px;align-items:end}
+.pics::before{content:"";position:absolute;inset:-6% -14% -10% 8%;border-radius:50%;border:18px solid #2e8b1222;border-top-color:#1359cf2e;border-left-color:#1359cf2e;z-index:0}
+.pics img{position:relative;z-index:1;border-radius:22px;object-fit:cover;width:100%;height:auto;box-shadow:0 14px 30px #0f4c5c26}
+.pics img:first-child{aspect-ratio:3/4}
+.pics img:last-child{aspect-ratio:4/5;margin-bottom:40px}
+
+/* serviços */
+.groups{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:36px}
+.group{border-radius:18px;padding:clamp(22px,3vw,34px);background:var(--panel)}
+.group.co{background:#eef3fc}
+.group>h3{font-size:22px;display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.group>h3::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--green)}
+.group.co>h3::before{background:var(--blue)}
+.svc{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;border-top:1px solid var(--line);padding:18px 0 6px}
+.svc .ic{width:46px;height:46px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--green)}
+.group.co .svc .ic{color:var(--blue)}
+.svc .ic svg{width:26px;height:26px}
+.svc h4{margin:0 0 4px;font-size:18px}
+.svc p{margin:0 0 10px;color:var(--muted);font-size:16.5px}
+
+/* para quem */
+.who{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:start}
+.who ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.who li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 46px;position:relative;font-weight:600;font-size:17px}
+.who li::before{content:"";position:absolute;left:16px;top:18px;width:16px;height:16px;border-radius:50%;border:4px solid var(--green)}
+
+/* empresas */
+.co-band{background:var(--teal);color:#fff}
+.co-band .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.co-band .kick{color:var(--yel)}
+.co-band p{color:#d6e6ea}
+.co-band ul{list-style:none;padding:0;margin:20px 0 26px;display:grid;gap:10px}
+.co-band li{display:flex;gap:12px;align-items:flex-start}
+.co-band li svg{width:22px;height:22px;flex:none;margin-top:3px}
+.co-pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.co-pics figure{margin:0}
+.co-pics figure:first-child{grid-column:1/-1}
+.co-pics img{width:100%;border-radius:16px;aspect-ratio:16/10;object-fit:cover}
+.co-pics figure:first-child img{aspect-ratio:16/8}
+.co-pics figcaption{font-size:14px;color:#b9d2d8;margin-top:6px}
+
+/* processo */
+.steps{list-style:none;padding:0;margin:34px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding-top:62px}
+.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:46px;height:46px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:800 20px Montserrat,sans-serif;box-shadow:0 0 0 6px #1359cf1f}
+.steps li:not(:last-child)::after{content:"";position:absolute;top:23px;left:58px;right:-12px;border-top:2px dashed #1359cf55}
+.steps h3{font-size:19px;margin-bottom:6px}.steps p{color:var(--muted);font-size:16.5px}
+
+/* galeria */
+.alt{background:var(--panel)}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:32px}
+.gal figure{margin:0;background:#fff;border-radius:14px;overflow:hidden}
+.gal img,.gal video{width:100%;aspect-ratio:4/5;object-fit:cover;background:#dfe9e4}
+.gal figcaption{font-size:14.5px;color:var(--muted);padding:10px 12px 12px;line-height:1.4}
+.vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.vids video{aspect-ratio:9/12;width:100%;object-fit:cover;background:#0b3a46;display:block}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--teal);background:#0f4c5c14;border-radius:99px;padding:1px 8px;margin-right:6px}
+
+/* equipa e horário */
+.info{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.box{border:1px solid var(--line);border-radius:18px;padding:clamp(22px,3vw,34px)}
+.person{display:flex;gap:18px;align-items:center;margin:18px 0 16px}
+.person img{width:72px;height:72px;border-radius:50%;background:var(--panel);padding:8px;object-fit:contain;flex:none}
+.person b{display:block;font:700 20px Montserrat,sans-serif}
+.person span{color:var(--green-d);font-weight:600}
+.box>p{color:var(--muted)}
+.hours{width:100%;border-collapse:collapse;margin-top:16px;font-size:17px}
+.hours td{padding:12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.hours td:last-child{text-align:end;font-weight:700;padding-inline-start:14px}
+.home{margin-top:16px;background:#fff7dc;border-radius:12px;padding:12px 16px;font-weight:600}
+
+/* perguntas */
+.faq{max-width:860px;margin-top:28px;display:grid;gap:10px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px}
+.faq summary{cursor:pointer;list-style:none;padding:16px 52px 16px 20px;font-weight:700;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font:700 24px Montserrat,sans-serif;color:var(--blue)}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{padding:0 20px 16px;margin:0;color:var(--muted)}
+
+/* opiniões */
+.fb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;margin-top:32px;align-items:start}
+.quotes{display:grid;gap:16px}
+.quote{background:var(--panel);border-radius:14px;padding:20px 22px;margin:0}
+.quote .st{color:#c79500;letter-spacing:2px}
+.quote p{margin:8px 0}.quote small{color:var(--muted)}
+.empty{border:2px dashed var(--line);border-radius:14px;padding:26px;color:var(--muted)}
+form{background:var(--panel);border-radius:18px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
+form h3{font-size:22px}
+label{display:grid;gap:6px;font-weight:700;font-size:16px}
+input,select,textarea{font:17px "Source Sans 3",sans-serif;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);min-height:48px}
+textarea{min-height:110px;resize:vertical}
+fieldset{border:0;padding:0;margin:0}
+legend{font-weight:700;font-size:16px;margin-bottom:6px}
+.stars{display:flex;flex-direction:row-reverse;justify-content:flex-end;gap:2px}
+.stars input{position:absolute;opacity:0;width:1px;height:1px}
+.stars label{font-size:32px;line-height:1;color:#cfd9d4;cursor:pointer;padding:4px;display:block}
+.stars input:checked~label,.stars label:hover,.stars label:hover~label{color:var(--yel)}
+.stars input:focus-visible+label{outline:3px solid var(--blue)}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.chk input{min-height:0;width:20px;height:20px;margin-top:4px;flex:none}
+.err{color:#b3261e;font-size:15px;min-height:1.2em;margin:0}
+.note{font-size:15px;color:var(--muted);margin:0}
+
+/* contacto */
+.contact{background:var(--teal);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
+.contact p{color:#d6e6ea}
+.contact .btn.wa{margin-top:20px;min-height:58px;font-size:19px;padding:0 30px}
+.cards{display:grid;gap:12px}
+.card{background:#fff;color:var(--ink);border-radius:14px;padding:15px 18px;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:center;text-decoration:none}
+.card small{display:block;font-size:14px;color:var(--muted)}
+.card span{font-weight:700;overflow-wrap:anywhere}
+.card .ic{width:40px;height:40px;border-radius:50%;background:var(--panel);display:grid;place-items:center;color:var(--green)}
+.card .ic svg{width:22px;height:22px}
+a.card:hover{box-shadow:0 0 0 3px var(--yel)}
+.maplink{display:inline-block;margin-top:2px;font-size:15px;color:var(--blue);font-weight:700}
+.social{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:22px}
+.social b{font-weight:600;margin-inline-end:4px}
+.social a{width:46px;height:46px;border-radius:50%;background:#ffffff1f;display:grid;place-items:center;color:#fff}
+.social a:hover{background:var(--yel);color:var(--teal-d)}
+.social svg{width:22px;height:22px}
+footer{background:var(--teal-d);color:#b9d2d8;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between;align-items:center}
+footer .fb-brand{display:flex;gap:12px;align-items:center}
+footer .fb-brand img{width:46px;height:46px;background:#fff;border-radius:50%;padding:5px}
+footer a{color:#fff}
+.float{position:fixed;right:18px;bottom:18px;z-index:9;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 6px 18px #0004}
+.float svg{width:32px;height:32px}
+
+@media (max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.steps li::after{display:none}.gal{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:820px){
+ .hero .wrap,.groups,.who,.co-band .wrap,.info,.fb,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .pics{max-width:520px}
+ .pics img:last-child{margin-bottom:24px}
+}
+@media (max-width:600px){
+ body{font-size:17px}
+ header{position:static}
+ .brand small{display:none}
+ .nav nav{margin-inline-start:0;gap:0 16px;flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none}
+ .nav nav a{flex:none;font-size:15px}
+ .nav{padding-block:6px}
+ .pics{max-width:420px;margin-inline:auto}
+ .band{padding-block:40px}
+ .hero p.lead{font-size:18px}
+ .btn{width:100%}
+ .facts{flex-direction:column;gap:8px}
+ .pics{gap:10px}.pics::before{border-width:12px}
+ .who ul{grid-template-columns:minmax(0,1fr)}
+ .steps{grid-template-columns:minmax(0,1fr)}
+ .gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .gal figcaption{font-size:13.5px;padding:8px 10px 10px}
+ .vids{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .vids figure:last-child{grid-column:1/-1}
+ .vids figure:last-child video{aspect-ratio:16/10}
+ .float{width:56px;height:56px;right:14px;bottom:14px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8.6-.1 1.9-.8 2.2-1.5s.3-1.3.2-1.5-.3-.3-.6-.4z"/></symbol>
+ <symbol id="i-rehab" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2"/><path d="M12 7v6l-3 7M12 13l3 7M7 10l5-1 5 1"/></symbol>
+ <symbol id="i-preg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4" r="2"/><path d="M10 7c-2 2-2 5 0 7l-1 7M10 14h3c3 0 4-3 2-5-1-1-3-1-4-2M13 14l1 7"/></symbol>
+ <symbol id="i-train" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7v10M18 7v10M3 9.5v5M21 9.5v5M6 12h12"/></symbol>
+ <symbol id="i-office" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="4.5" r="2"/><path d="M9 7v6h5l1 7M9 10l-4-3M9 10l4-4M5 20h14M18 13v7"/></symbol>
+ <symbol id="i-hands" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V6a1.5 1.5 0 0 1 3 0v4M10 10V4.5a1.5 1.5 0 0 1 3 0V10M13 10V5.5a1.5 1.5 0 0 1 3 0V11M16 11V8a1.5 1.5 0 0 1 3 0v6c0 4-3 7-7 7-3 0-5-2-6-4l-2-4a1.5 1.5 0 0 1 2.6-1.5L7 13"/></symbol>
+ <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+ <symbol id="i-team" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="7" r="2.5"/><circle cx="16" cy="7" r="2.5"/><path d="M3 20c0-4 2-7 5-7s5 3 5 7M11 20c0-4 2-7 5-7s5 3 5 7"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" stroke-width="2"/><path d="M7.5 12.5l3 3 6-6.5"/></symbol>
+ <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></symbol>
+ <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+ <symbol id="s-facebook" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z"/></symbol>
+ <symbol id="s-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M16.5 3c.3 2.2 1.6 3.6 3.7 3.8v2.6c-1.3.1-2.5-.3-3.7-1v6.3c0 3.6-3.3 5.9-6.6 4.9-3.6-1.1-4.6-5.7-1.9-8.2 1.2-1.1 2.6-1.5 4.3-1.3v2.8c-.8-.2-1.6-.1-2.2.4-1.2.9-1 2.9.4 3.5 1.4.6 3-.4 3-2V3z"/></symbol>
+ <symbol id="s-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></symbol>
+</svg>
+
+<header>
+ <div class="nav">
+  <a class="brand" href="#inicio"><img src="assets/emblem.png" alt="" width="50" height="50"><span><b><span>VIDA</span> <span>VITAL</span></b><small>Centro de exercício, saúde física e bem-estar</small></span></a>
+  <nav aria-label="Secções">
+   <a href="#servicos">Serviços</a>
+   <a href="#empresas">Empresas</a>
+   <a href="#galeria">Galeria</a>
+   <a href="#perguntas">Perguntas</a>
+   <a href="#contacto">Contacto</a>
+   <a class="lang" href="en/index.html" hreflang="en" lang="en">EN</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero band" id="inicio">
+ <div class="wrap">
+  <div>
+   <span class="kick">Malhangalene, Maputo</span>
+   <h1>Movimento, saúde e qualidade de vida</h1>
+   <p class="lead">Ajudamos a recuperar o movimento depois de uma lesão, uma cirurgia ou uma doença crónica, acompanhamos a gravidez e o pós-parto e levamos a ginástica laboral às empresas. Cada plano é feito para a pessoa, no centro ou em sua casa.</p>
+   <div class="cta">
+    <a class="btn wa" href="https://wa.me/258878617839?text=Ol%C3%A1%2C%20gostaria%20de%20marcar%20uma%20sess%C3%A3o%20na%20Vida%20Vital."><svg><use href="#wa"/></svg>Marcar pelo WhatsApp</a>
+    <a class="btn sec" href="#servicos">Ver serviços</a>
+   </div>
+   <ul class="facts"><li>Segunda a sexta, das 5h às 21h</li><li>Atendimento ao domicílio</li><li>Programas para empresas</li></ul>
+  </div>
+  <div class="pics">
+   <img src="media/treino-molas.jpg" alt="" width="600" height="800">
+   <img src="media/joelho-elastico.jpg" alt="" width="600" height="750">
+  </div>
+ </div>
+</section>
+
+<section class="band" id="servicos">
+ <div class="wrap">
+  <h2>Serviços</h2>
+  <p class="intro">Trabalhamos com pessoas e com empresas. Cada acompanhamento começa por perceber a sua situação e os seus objectivos.</p>
+  <div class="groups">
+   <article class="group"><h3>Para si</h3><div id="g1"></div></article>
+   <article class="group co"><h3>Para a sua empresa</h3><div id="g2"></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="para-quem">
+ <div class="wrap who">
+  <div><h2>Quando nos procurar</h2><p class="intro">Muitas pessoas chegam até nós por uma destas razões. Se tem um diagnóstico ou exames, traga-os para a primeira sessão.</p></div>
+  <ul id="who"></ul>
+ </div>
+</section>
+
+<section class="band co-band" id="empresas">
+ <div class="wrap">
+  <div>
+   <span class="kick">Para a sua empresa</span>
+   <h2 style="margin-top:8px">Saúde no local de trabalho</h2>
+   <p style="margin-top:16px">Passar muitas horas sentado ou repetir os mesmos movimentos deixa marcas no corpo. Vamos à sua empresa com ginástica laboral e quick massage, ajudamos a prevenir lesões ocupacionais e organizamos actividades de team building com movimento.</p>
+   <ul id="colist"></ul>
+   <a class="btn wa" href="https://wa.me/258878617839?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20proposta%20de%20gin%C3%A1stica%20laboral%20ou%20quick%20massage%20para%20a%20minha%20empresa."><svg><use href="#wa"/></svg>Pedir proposta para a empresa</a>
+  </div>
+  <div class="co-pics">
+   <figure><img src="media/cadeiras-evento.jpg" alt="Cadeiras de quick massage preparadas para um evento empresarial." loading="lazy"><figcaption>Cadeiras de quick massage preparadas para um evento empresarial.</figcaption></figure>
+   <figure><img src="media/quick-massage-2.jpg" alt="Sessão de quick massage durante um evento." loading="lazy"><figcaption>Sessão de quick massage durante um evento.</figcaption></figure>
+   <figure><img src="media/laboral.jpg" alt="Ginástica laboral ao ar livre com uma equipa." loading="lazy"><figcaption>Ginástica laboral ao ar livre com uma equipa.</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="como-funciona">
+ <div class="wrap">
+  <h2>Como funciona</h2>
+  <ol class="steps">
+   <li><h3>Contacto</h3><p>Fale connosco pelo WhatsApp ou por telefone e diga-nos o que procura.</p></li>
+   <li><h3>Primeira sessão</h3><p>Conversamos sobre a sua história, os exames que tiver e o que quer alcançar.</p></li>
+   <li><h3>Plano personalizado</h3><p>Definimos o tipo de sessões, a frequência e o local: no centro, em sua casa ou na empresa.</p></li>
+   <li><h3>Acompanhamento</h3><p>Ajustamos o plano à medida que avança e combinamos os próximos passos consigo.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band alt" id="galeria">
+ <div class="wrap">
+  <h2>O nosso trabalho</h2>
+  <p class="intro">Imagens de sessões no centro, ao domicílio e em empresas. Por respeito à privacidade, não mostramos o rosto de clientes nem da equipa.</p>
+  <div class="gal" id="gal"></div>
+  <div class="vids" id="vids"></div>
+ </div>
+</section>
+
+<section class="band" id="equipa">
+ <div class="wrap info">
+  <div class="box">
+   <h2>Quem o acompanha</h2>
+   <div class="person"><img src="assets/emblem.png" alt=""><div><b>Albasine Fulane</b><span>Fisioterapeuta, responsável pelo centro</span></div></div>
+   <p>Na Vida Vital, a reabilitação física e a promoção do bem-estar andam a par do exercício e dos programas para empresas. O acompanhamento é feito de perto, com planos ajustados a cada pessoa.</p>
+  </div>
+  <div class="box" id="horario">
+   <h2>Horário</h2>
+   <table class="hours">
+    <tr><td>Segunda a sexta</td><td>5h às 21h</td></tr>
+    <tr><td>Sábado</td><td>8h às 14h</td></tr>
+    <tr><td>Fins de semana e feriados</td><td>Urgências, com marcação</td></tr>
+   </table>
+   <p class="home">Também atendemos ao domicílio, com marcação prévia.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band alt" id="perguntas">
+ <div class="wrap">
+  <h2>Perguntas frequentes</h2>
+  <div class="faq" id="faq"></div>
+ </div>
+</section>
+
+<section class="band" id="opinioes">
+ <div class="wrap">
+  <h2>Opiniões</h2>
+  <p class="intro">Já fez sessões connosco? A sua opinião ajuda-nos a melhorar e ajuda outras pessoas a decidir.</p>
+  <div class="fb">
+   <div class="quotes" id="quotes"></div>
+   <form id="fbf" novalidate>
+    <h3>Deixe a sua opinião</h3>
+    <label>Nome<input id="f-name" autocomplete="given-name" required></label>
+    <label>Serviço<select id="f-svc"></select></label>
+    <fieldset>
+     <legend>Avaliação</legend>
+     <div class="stars" id="stars"></div>
+    </fieldset>
+    <label>Comentário<textarea id="f-msg" required></textarea></label>
+    <label class="chk"><input type="checkbox" id="f-ok">Autorizo a publicação desta opinião no site, apenas com o meu primeiro nome.</label>
+    <p class="err" id="f-err" role="alert"></p>
+    <button class="btn wa" type="submit"><svg><use href="#wa"/></svg>Enviar pelo WhatsApp</button>
+    <p class="note">A mensagem abre no WhatsApp, já preenchida, e só é enviada quando carregar em enviar.</p>
+   </form>
+  </div>
+ </div>
+</section>
+
+<section class="band contact" id="contacto">
+ <div class="wrap">
+  <div>
+   <h2>Marque a sua sessão</h2>
+   <p style="margin-top:14px;max-width:30em">Envie-nos uma mensagem no WhatsApp com o que precisa e o horário que prefere. Também pode ligar, escrever por email ou visitar-nos em Malhangalene.</p>
+   <a class="btn wa" href="https://wa.me/258878617839?text=Ol%C3%A1%2C%20gostaria%20de%20marcar%20uma%20sess%C3%A3o%20na%20Vida%20Vital."><svg><use href="#wa"/></svg>Conversar no WhatsApp</a>
+   <div class="social" id="social"></div>
+  </div>
+  <div class="cards">
+   <a class="card" href="https://wa.me/258878617839">
+    <span class="ic"><svg><use href="#wa"/></svg></span>
+    <div><small>WhatsApp e chamadas</small><span>+258 87 861 7839</span></div>
+   </a>
+   <a class="card" href="tel:+258842232250">
+    <span class="ic"><svg><use href="#i-phone"/></svg></span>
+    <div><small>Chamadas</small><span>+258 84 223 2250</span></div>
+   </a>
+   <a class="card" href="mailto:fulane.vidavital.mz@gmail.com">
+    <span class="ic"><svg><use href="#i-mail"/></svg></span>
+    <div><small>Email</small><span>fulane.vidavital.mz@gmail.com</span></div>
+   </a>
+   <div class="card">
+    <span class="ic"><svg><use href="#i-pin"/></svg></span>
+    <div><small>Endereço</small><span>Rua Príncipe Godido, casa n.º 6, Malhangalene, Maputo</span><br><a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Rua%20Pr%C3%ADncipe%20Godido%206%2C%20Malhangalene%2C%20Maputo" target="_blank" rel="noopener">Ver no mapa</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:26px">
+ <div class="wrap">
+  <div class="fb-brand"><img src="assets/emblem.png" alt=""><span>Vida Vital, Centro de Exercício, Saúde Física e Bem-Estar, EI<br>Rua Príncipe Godido, casa n.º 6, Malhangalene, Maputo</span></div>
+  <span>Site feito por <a href="https://faboobakar-cmyk.github.io/fra-consultoria/" target="_blank" rel="noopener">FRA Consultoria</a></span>
+ </div>
+</footer>
+
+<a class="float" href="https://wa.me/258878617839?text=Ol%C3%A1%2C%20gostaria%20de%20marcar%20uma%20sess%C3%A3o%20na%20Vida%20Vital." aria-label="Conversar no WhatsApp"><svg color="#fff"><use href="#wa"/></svg></a>
+
+<script>
+{
+const L={"g1": [["rehab", "Reabilitação física personalizada", "Tratamento individual para recuperar força, mobilidade e autonomia depois de lesões, cirurgias, acidentes ou doenças crónicas."], ["preg", "Acompanhamento de gestantes", "Exercício e cuidados adaptados à gravidez, e recuperação do corpo depois do parto."], ["train", "Treino personalizado", "Plano de exercício à sua medida, para ganhar condição física, controlar o peso ou voltar a mexer-se com segurança."]], "g2": [["office", "Ginástica laboral", "Sessões curtas de alongamento e exercício no local de trabalho, para aliviar a tensão e a fadiga."], ["hands", "Quick massage", "Massagem rápida em cadeira própria, no escritório ou em eventos da empresa."], ["shield", "Prevenção de lesões ocupacionais", "Orientação sobre postura e movimento para reduzir dores e lesões ligadas ao trabalho."], ["team", "Team building", "Actividades de grupo com movimento, para aproximar a equipa e promover hábitos saudáveis."]], "who": ["Recuperação depois de uma lesão, fractura ou cirurgia", "Dores nas costas, no pescoço ou nas articulações", "Sequelas de AVC e outras condições neurológicas", "Lesões causadas por acidentes de viação ou de trabalho", "Gravidez e recuperação pós-parto", "Perda de mobilidade e de equilíbrio com a idade"], "gal": [["mobilizacao-joelho.jpg", "Mobilização da perna numa sessão ao domicílio."], ["treino-molas.jpg", "Treino de força com elásticos."], ["elastico.jpg", "Exercício com banda elástica, sentado."], ["massagem-perna.jpg", "Massagem terapêutica na marquesa."], ["stepper.jpg", "Exercício de membros inferiores com stepper."], ["maos.jpg", "Exercícios para as mãos e os punhos."], ["joelho-elastico.jpg", "Fortalecimento do joelho."], ["costas.jpg", "Preparação para uma sessão de terapia."]], "vids": [["video-marcha", "Treino de marcha com canadiana."], ["video-stepper", "Exercício no stepper com apoio do andarilho."], ["video-mao", "Mobilização da mão."]], "faq": [["Fazem atendimento ao domicílio?", "Sim. Marque pelo WhatsApp ou por telefone e combinamos o dia e a hora."], ["Qual é o horário?", "De segunda a sexta, das 5h às 21h, e ao sábado, das 8h às 14h. Aos fins de semana e feriados atendemos urgências, com marcação."], ["Trabalham com empresas?", "Sim. Levamos ginástica laboral, quick massage e actividades de team building ao local de trabalho ou a eventos da empresa."], ["O que devo levar à primeira sessão?", "Roupa confortável e, se tiver, relatórios médicos e exames relacionados com o seu problema."], ["Quanto custa?", "O preço depende do serviço, do número de sessões e do local. Envie-nos uma mensagem e respondemos com os valores."]], "quotes": [], "empty": "Ainda não há opiniões publicadas. Se já fez sessões connosco, deixe a primeira ao lado.", "svcList": ["Reabilitação física", "Acompanhamento de gestantes", "Treino personalizado", "Ginástica laboral", "Quick massage", "Outro"], "fErr": "Escreva o seu nome e o comentário antes de enviar.", "fHead": "Opinião sobre a Vida Vital", "fN": "Nome", "fS": "Serviço", "fR": "Avaliação", "fC": "Comentário", "fYes": "Autorizo a publicação no site.", "fNo": "Não autorizo a publicação.", "links": {"facebook": "", "tiktok": "", "instagram": ""}, "wa": "258878617839", "root": "", "colist": ["Sessões no escritório, no estaleiro ou em eventos", "Cadeiras de massagem e equipamento levados por nós", "Horários combinados com a rotina da equipa"], "vid": "Vídeo sem som", "social": "Siga-nos"};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+/* serviços */
+const svc=a=>a.map(([i,t,d])=>`<div class="svc"><span class="ic"><svg aria-hidden="true"><use href="#i-${i}"/></svg></span><div><h4>${esc(t)}</h4><p>${esc(d)}</p></div></div>`).join('');
+$('g1').innerHTML=svc(L.g1);$('g2').innerHTML=svc(L.g2);
+$('who').innerHTML=L.who.map(w=>`<li>${esc(w)}</li>`).join('');
+$('colist').innerHTML=L.colist.map(t=>`<li><svg aria-hidden="true" color="#f5b800"><use href="#i-check"/></svg><span>${esc(t)}</span></li>`).join('');
+
+/* galeria: fotografias em media/, sem rostos */
+const M=L.root+'media/';
+$('gal').innerHTML=L.gal.map(([f,c])=>`<figure><img src="${M}${f}" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join('');
+$('vids').innerHTML=L.vids.map(([f,c])=>`<figure style="margin:0;background:#fff;border-radius:14px;overflow:hidden"><video src="${M}${f}.mp4" poster="${M}${f}.jpg" controls muted playsinline preload="none" aria-label="${esc(c)}"></video><figcaption style="font-size:14.5px;color:var(--muted);padding:10px 12px 12px;line-height:1.4"><span class="tag">${esc(L.vid)}</span>${esc(c)}</figcaption></figure>`).join('');
+
+/* perguntas */
+$('faq').innerHTML=L.faq.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
+
+/* redes sociais: só aparecem as que têm endereço em strings.py */
+const soc=Object.entries(L.links).filter(([k,v])=>v);
+$('social').innerHTML=soc.length?`<b>${esc(L.social)}</b>`+soc.map(([k,v])=>`<a href="${esc(v)}" target="_blank" rel="noopener" aria-label="${k}"><svg><use href="#s-${k}"/></svg></a>`).join(''):'';
+
+/* opiniões publicadas: só com autorização do cliente. Formato: {n:"Nome", s:"Serviço", r:5, t:"Texto"} */
+const Q=L.quotes;
+$('quotes').innerHTML=Q.length?Q.map(q=>`<figure class="quote"><div class="st" aria-label="${q.r}/5">${'★'.repeat(q.r)}${'☆'.repeat(5-q.r)}</div><p>${esc(q.t)}</p><small>${esc(q.n)}, ${esc(q.s)}</small></figure>`).join(''):`<div class="empty">${L.empty}</div>`;
+
+/* formulário de opinião: monta a mensagem e abre o WhatsApp */
+$('f-svc').innerHTML=L.svcList.map(s=>`<option>${esc(s)}</option>`).join('');
+$('stars').innerHTML=[5,4,3,2,1].map(n=>`<input type="radio" name="r" id="r${n}" value="${n}"${n===5?' checked':''}><label for="r${n}" title="${n}/5" aria-label="${n}/5">★</label>`).join('');
+$('fbf').addEventListener('submit',e=>{
+ e.preventDefault();
+ const name=$('f-name').value.trim(),msg=$('f-msg').value.trim(),err=$('f-err');
+ if(!name||!msg){err.textContent=L.fErr;return}
+ err.textContent='';
+ const r=document.querySelector('input[name=r]:checked').value;
+ const ok=$('f-ok').checked?L.fYes:L.fNo;
+ const txt=`${L.fHead}\n${L.fN}: ${name}\n${L.fS}: ${$('f-svc').value}\n${L.fR}: ${r}/5\n${L.fC}: ${msg}\n${ok}`;
+ const a=document.createElement('a');a.href='https://wa.me/'+L.wa+'?text='+encodeURIComponent(txt);a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();
+});
+
+/* um vídeo de cada vez */
+document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>o!==v&&o.pause())));
+}
+</script>
+</body>
+</html>
